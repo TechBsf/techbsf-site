@@ -375,7 +375,7 @@ input::placeholder{color:#7d8698}
 </style>
 </head>
 <!-- CAL.COM : mettre le lien de réservation dans data-cal (ex. https://cal.com/techbsf/30min). Vide = formulaire de démonstration. -->
-<body data-cal="https://cal.com/techbsf">
+<body data-cal="https://cal.com/techbsf" data-w3f="84809d35-c198-4638-98dd-3a75744104db">
 <a class="skip" href="#contenu">Aller au contenu</a>
 
 <header class="top">
@@ -563,6 +563,7 @@ input::placeholder{color:#7d8698}
         <p class="pilot"><strong>Programme pilote&nbsp;:</strong> pour les deux premières entreprises, tarif réduit en échange d'une étude de cas anonymisée.</p>
       </div>
       <form id="f" novalidate>
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
         <label for="need">Votre demande</label>
         <select id="need" name="need"><option>Appel de 30 minutes</option><option>Pré-diagnostic gratuit</option></select>
         <label for="mail">E-mail professionnel</label>
@@ -571,7 +572,7 @@ input::placeholder{color:#7d8698}
           <button class="btn solid" type="submit">Envoyer</button>
         </div>
         <p id="err" role="alert"></p>
-        <p id="done" role="status">Version de démonstration&nbsp;: rien n'est envoyé. Le lien de réservation sera branché à la mise en ligne.</p>
+        <p id="done" role="status"></p>
         <p class="note">Réponse sous 24&nbsp;h ouvrées. Ou écrivez à <a class="link" href="mailto:ab@techbsf.fr">ab@techbsf.fr</a>.</p>
         <p class="privacy">Votre e-mail sert uniquement à vous répondre. <a href="mentions-legales.html#confidentialite">Confidentialité</a></p>
       </form>
@@ -628,21 +629,30 @@ btn.addEventListener('click',()=>{
 });
 }
 {
-const cal=document.body.dataset.cal;
+const cal=document.body.dataset.cal,key=document.body.dataset.w3f,to='ab@techbsf.fr';
 if(cal){
   document.querySelectorAll('a[href="#rdv"].btn').forEach(a=>{a.href=cal;a.rel='noopener'});
-  document.getElementById('f').outerHTML=`<p><a class="btn solid" href="${encodeURI(cal)}" rel="noopener">Réserver un appel</a></p>`;
-}else{
-  const f=document.getElementById('f'),err=document.getElementById('err'),done=document.getElementById('done'),mail=document.getElementById('mail');
-  const need=document.getElementById('need');
-  document.querySelectorAll('a[href="#prediag"]').forEach(a=>a.addEventListener('click',()=>{need.selectedIndex=1}));
-  document.querySelectorAll('a[href="#rdv"]').forEach(a=>a.addEventListener('click',()=>{need.selectedIndex=0}));
-  f.addEventListener('submit',e=>{
-    e.preventDefault();
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail.value.trim())){err.textContent='Indiquez un e-mail professionnel valide.';mail.setAttribute('aria-invalid','true');done.style.display='none';mail.focus();return}
-    err.textContent='';mail.removeAttribute('aria-invalid');done.style.display='block';
-  });
+  const lead=document.querySelector('#rdv .end-panel form')||document.getElementById('f');
+  lead.insertAdjacentHTML('beforebegin',`<p><a class="btn solid" href="${encodeURI(cal)}" rel="noopener">Réserver un appel de 30&nbsp;minutes</a></p><p class="note">Ou laissez votre e-mail&nbsp;:</p>`);
 }
+const f=document.getElementById('f'),err=document.getElementById('err'),done=document.getElementById('done'),mail=document.getElementById('mail'),need=document.getElementById('need');
+document.querySelectorAll('a[href="#prediag"]').forEach(a=>a.addEventListener('click',()=>{need.selectedIndex=1}));
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const m=mail.value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)){err.textContent='Indiquez un e-mail professionnel valide.';mail.setAttribute('aria-invalid','true');done.style.display='none';mail.focus();return}
+  err.textContent='';mail.removeAttribute('aria-invalid');
+  if(f.botcheck&&f.botcheck.checked)return;
+  if(!key){location.href='mailto:'+to+'?subject='+encodeURIComponent('Demande : '+need.value)+'&body='+encodeURIComponent('Mon e-mail : '+m);done.textContent='Votre messagerie s\u2019ouvre : envoyez le message pour finaliser.';done.style.display='block';return}
+  const btn=f.querySelector('button');btn.disabled=true;
+  try{
+    const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:key,subject:'techbsf.fr : '+need.value,from_name:'Site TechBSF',email:m,demande:need.value,botcheck:''})});
+    const j=await r.json();
+    if(!j.success)throw 0;
+    done.textContent='Merci, demande bien reçue. Réponse sous 24\u00a0h ouvrées.';done.style.display='block';f.reset();
+  }catch(x){err.textContent='Envoi impossible. Écrivez-nous à '+to+'.'}
+  btn.disabled=false;
+});
 }
 {
 // filet sous le menu après défilement
