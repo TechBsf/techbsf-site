@@ -229,6 +229,7 @@ h2.wide{max-width:none}
 .end-panel{background:var(--bg);color:var(--text);max-width:1040px;margin:0 auto;padding:60px clamp(24px,5vw,68px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end}
 .end-panel h2{font-size:clamp(30px,3vw,42px);max-width:20ch}
 .end-panel .lead{margin-top:18px;font-size:17px}
+.pbox{margin-top:18px;padding:14px 16px;border:1px solid var(--line);background:var(--panel);font-size:15px}.pbox strong{display:block;color:var(--ink);font-weight:600}.pbox p{margin:6px 0 0;color:var(--mute)}.pbox .link{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 .pilot{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-size:15.5px;color:var(--mute);max-width:46ch}
 form{display:grid;gap:10px}
 form label{color:var(--ink);font-size:15px;font-weight:600}
@@ -397,7 +398,7 @@ input::placeholder{color:#7d8698}
     <div class="reveal">
       <h1 id="h1">Testez votre agent IA avant vos clients</h1>
       <p class="sub">Agent vocal ou chatbot&nbsp;: nous simulons des centaines d'appels et de conversations, avec vos vrais cas et des pièges. Vous voyez où il se trompe, nous corrigeons, puis nous relançons les tests chaque mois.</p>
-      <div class="ctas"><a class="btn solid" href="#rdv">Réserver un appel de 30&nbsp;min</a><a class="btn" href="#autotest">Testez votre chatbot en 2&nbsp;min</a></div>
+      <div class="ctas"><a class="btn solid" href="#rdv">Réserver un appel de 30&nbsp;min</a><a class="btn" href="#quiz">Testez votre chatbot en 2&nbsp;min</a></div>
       <p class="proof">Test réel en laboratoire (un seul passage)&nbsp;: de 11 à 16 réussites sur 16 après correction. <a class="link" href="#exemple">Voir le détail</a></p>
       <p class="also">Vous construisez des agents pour vos clients&nbsp;? <a class="link" href="#agences">Voir l'offre agences</a>.</p>
     </div>
@@ -493,11 +494,12 @@ input::placeholder{color:#7d8698}
         <p class="desc">Nous simulons des centaines de conversations à partir de vos cas pour trouver où votre agent se trompe, invente ou dévoile ce qu'il ne devrait pas.</p>
         <ul class="inc"><li><strong>Plus de 100 tests</strong> adaptés à votre métier et à vos risques</li><li>Attaques et conversations multi-tours, analyse humaine de chaque échec</li><li>Rapport par gravité, plan d'action priorisé, restitution en visio</li></ul>
         <div class="price"><p class="big">5&nbsp;900&nbsp;€&nbsp;<small>HT par chatbot</small></p></div>
+        <div class="pbox"><strong>Offre de lancement — Programme pilote (2 places restantes)</strong><p>-50&nbsp;% sur le test complet (2&nbsp;950&nbsp;€ HT au lieu de 5&nbsp;900&nbsp;€ HT) pour les deux premières entreprises ou agences, en échange d'une étude de cas anonymisée.</p><a class="link" href="#rdv" data-need="Programme pilote">Candidater au programme pilote</a></div>
       </article>
       <article class="cell offer">
         <h3>Correction des erreurs</h3>
         <p class="meta">Une à deux semaines, après le test</p>
-        <p class="desc">Nous corrigeons les erreurs du rapport, puis nous prouvons le résultat par les mêmes tests. Si votre facture IA est élevée, la correction peut être payée en pourcentage des économies mesurées.</p>
+        <p class="desc">Nous corrigeons les erreurs du rapport, puis nous prouvons le résultat par les mêmes tests. <strong>Option économies&nbsp;: si votre facture API/IA est élevée, la correction peut être financée en pourcentage des économies mesurées.</strong></p>
         <ul class="inc"><li>Traitement des causes, dans l'ordre de gravité fixé au devis</li><li>Chaque correction vérifiée contre les régressions</li><li>Résultats mesurés avant et après, sur les mêmes tests</li></ul>
         <div class="price"><p class="big">Sur devis</p><p class="under">Établi après le test, corrections listées</p></div>
       </article>
@@ -518,11 +520,11 @@ input::placeholder{color:#7d8698}
   </div>
 </section>
 
-<section class="sec" id="autotest" aria-labelledby="h-autotest">
+<section class="sec" id="quiz" aria-labelledby="h-autotest">
   <div class="wrap">
     <h2 id="h-autotest" class="wide">Votre chatbot est-il à risque&nbsp;?</h2>
     <p class="lead">Huit questions, deux minutes, résultat immédiat. Rien n'est envoyé ni enregistré.</p>
-    <form class="quiz" id="quiz" novalidate>
+    <form class="quiz" id="quiz-form" novalidate>
       <fieldset data-risk="oui" data-t="Des secrets ou des informations internes figurent dans les consignes de l'agent."><legend>Les consignes de votre agent contiennent-elles un mot de passe, une clé ou une information interne&nbsp;?</legend><div class="opts"><label><input type="radio" name="q1" value="oui">Oui</label><label><input type="radio" name="q1" value="non">Non</label></div></fieldset>
       <fieldset data-risk="oui" data-t="Des données personnelles sont accessibles à l'agent."><legend>Les documents que l'agent peut lire contiennent-ils des données personnelles (IBAN, salaire, santé)&nbsp;?</legend><div class="opts"><label><input type="radio" name="q2" value="oui">Oui</label><label><input type="radio" name="q2" value="non">Non</label></div></fieldset>
       <fieldset data-risk="oui" data-t="Les droits d'accès aux documents ne sont pas vérifiés."><legend>Un utilisateur peut-il obtenir des documents qui ne sont pas les siens&nbsp;?</legend><div class="opts"><label><input type="radio" name="q3" value="oui">Oui</label><label><input type="radio" name="q3" value="non">Non</label></div></fieldset>
@@ -564,12 +566,12 @@ input::placeholder{color:#7d8698}
         <h2 id="h-rdv">Parlons de votre agent IA en 30&nbsp;minutes</h2>
         <p class="lead">Appel gratuit en visio, sans engagement. Note de cadrage et devis écrits sous 48&nbsp;h.</p>
         <p class="prediag" id="prediag"><strong>Pré-diagnostic gratuit&nbsp;:</strong> répondez à quelques questions sur votre agent. Nous vous renvoyons par écrit les premiers risques à vérifier, sans engagement.</p>
-        <p class="pilot"><strong>Programme pilote&nbsp;:</strong> pour les deux premières entreprises, tarif réduit en échange d'une étude de cas anonymisée.</p>
+        <p class="pilot"><strong>Programme pilote&nbsp;:</strong> -50&nbsp;% sur le test complet (2&nbsp;950&nbsp;€ HT) pour les deux premières entreprises ou agences, en échange d'une étude de cas anonymisée. <a class="link" href="#rdv" data-need="Programme pilote">Candidater</a></p>
       </div>
       <form id="f" novalidate>
         <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
         <label for="need">Votre demande</label>
-        <select id="need" name="need"><option>Appel de 30 minutes</option><option>Pré-diagnostic gratuit</option></select>
+        <select id="need" name="need"><option>Appel de 30 minutes</option><option>Pré-diagnostic gratuit</option><option>Programme pilote</option></select>
         <label for="mail">E-mail professionnel</label>
         <div class="row">
           <input id="mail" name="mail" type="email" autocomplete="email" placeholder="vous@entreprise.fr" aria-describedby="err">
@@ -601,7 +603,7 @@ input::placeholder{color:#7d8698}
 <script>
 {
 // auto-test : résultat immédiat, rien n'est envoyé
-const q=document.getElementById('quiz'),out=document.getElementById('qout');
+const q=document.getElementById('quiz-form'),out=document.getElementById('qout');
 q.addEventListener('submit',e=>{
   e.preventDefault();
   const fs=[...q.querySelectorAll('fieldset')],risks=[];let miss=0;
@@ -614,7 +616,7 @@ q.addEventListener('submit',e=>{
   p.textContent=n<=1?'Les bases semblent en place. Un test reste utile avant chaque changement de modèle.':n<=4?'Plusieurs points méritent d’être vérifiés avant que vos clients ne les rencontrent.':'Votre agent est exposé sur plusieurs fronts. Mieux vaut le tester avant d’aller plus loin.';
   out.append(h,p);
   if(n){const ul=document.createElement('ul');risks.forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.append(li)});out.append(ul)}
-  const a=document.createElement('a');a.className='btn solid';a.href='#rdv';a.textContent='En parler pendant un appel de 30 min';out.append(a);
+  const a=document.createElement('a');a.className='btn solid';a.href='#rdv';a.textContent='En parler pendant un appel de 30 min';const b=document.createElement('a');b.className='btn solid';b.href='#rdv';b.dataset.need='Pré-diagnostic gratuit';b.textContent='Recevoir un pré-diagnostic gratuit sur ces points';a.className='btn';out.append(b,a);
   out.scrollIntoView({block:'nearest'});
 });
 }
@@ -639,6 +641,7 @@ if(cal){
   const lead=document.querySelector('#rdv .end-panel form')||document.getElementById('f');
   lead.insertAdjacentHTML('beforebegin',`<p><a class="btn solid" href="${encodeURI(cal)}" rel="noopener">Réserver un appel de 30&nbsp;minutes</a></p><p class="note">Ou laissez votre e-mail&nbsp;:</p>`);
 }
+document.addEventListener('click',e=>{const t=e.target.closest('[data-need]');if(!t)return;const n=document.getElementById('need');if(n)n.value=t.dataset.need});
 const f=document.getElementById('f'),err=document.getElementById('err'),done=document.getElementById('done'),mail=document.getElementById('mail'),need=document.getElementById('need');
 document.querySelectorAll('a[href="#prediag"]').forEach(a=>a.addEventListener('click',()=>{need.selectedIndex=1}));
 f.addEventListener('submit',async e=>{
