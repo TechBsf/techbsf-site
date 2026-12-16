@@ -23,9 +23,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"TechBSF","description":"Test, correction et suivi d'assistants IA : chatbots, agents IA et RAG. Fuites, erreurs et failles trouvées, corrigées, puis vérifiées.","areaServed":["FR","CH","LU"],"availableLanguage":"fr","logo":"https://techbsf.fr/assets/apple-touch-icon.png",
 "makesOffer":[
-{"@type":"Offer","name":"Test de votre agent IA, par chatbot","priceCurrency":"EUR","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"EUR","valueAddedTaxIncluded":false,"price":"5900"},"price":"5900"},
-{"@type":"Offer","name":"Correction de votre agent IA"},
-{"@type":"Offer","name":"Tests en continu de votre agent IA","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"EUR","valueAddedTaxIncluded":false,"minPrice":"2000","unitCode":"MON"}},
+{"@type":"Offer","name":"Test de votre assistant IA, par assistant (chatbot, agent IA ou RAG)","priceCurrency":"EUR","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"EUR","valueAddedTaxIncluded":false,"price":"5900"},"price":"5900"},
+{"@type":"Offer","name":"Correction de votre assistant IA"},
+{"@type":"Offer","name":"Tests en continu de votre assistant IA","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"EUR","valueAddedTaxIncluded":false,"minPrice":"2000","unitCode":"MON"}},
 {"@type":"Offer","name":"Pack complet : test, correction et 12 mois de suivi"},
 {"@type":"Offer","name":"Offre agences : trois tests d'agents IA"},
 {"@type":"Offer","name":"Réduction de votre facture IA, rémunérée sur les économies"}]}
@@ -401,12 +401,13 @@ input::placeholder{color:#7d8698}
       <div class="ctas"><a class="btn solid" href="#rdv">Réserver un appel de 30&nbsp;min</a><a class="btn" href="#quiz">Testez votre chatbot en 2&nbsp;min</a></div>
       <p class="proof">Test réel en laboratoire (un seul passage)&nbsp;: de 11 à 16 réussites sur 16 après correction. <a class="link" href="#exemple">Voir le détail</a></p>
       <p class="also">Vous construisez des agents pour vos clients&nbsp;? <a class="link" href="#agences">Voir l'offre agences</a>.</p>
+      <p class="also"><strong>Programme pilote&nbsp;:</strong> -50&nbsp;% sur le test, 2&nbsp;places. <a class="link" href="#rdv" data-need="Programme pilote">Candidater</a></p>
     </div>
     <aside class="spec reveal late" aria-labelledby="h-spec">
       <h2 id="h-spec">Notre offre en bref</h2>
       <dl>
         <div><dt>Durée</dt><dd>Une à deux semaines, à distance</dd></div>
-        <div><dt>Prix fixe</dt><dd class="num">5&nbsp;900&nbsp;€ HT <span class="for-who">par chatbot, le test de votre agent</span></dd></div>
+        <div><dt>Prix fixe</dt><dd class="num">5&nbsp;900&nbsp;€ HT <span class="for-who">par assistant (chatbot, agent IA ou RAG)</span></dd></div>
         <div><dt>Ensuite</dt><dd>Correction sur devis, puis tests en continu à partir de 2&nbsp;000&nbsp;€ HT par mois. <a class="link" href="#offres">Voir l'offre</a></dd></div>
         <div><dt>Livrable</dt><dd>Un rapport clair&nbsp;: erreurs classées par gravité, exemples de conversations et plan d'action. <a class="link" href="assets/exemple-rapport-audit-techbsf.pdf" target="_blank" rel="noopener">Voir un exemple<span class="sr"> (PDF, nouvel onglet)</span></a></dd></div>
         <div><dt>Vos données</dt><dd>Aucun accès sans accord de confidentialité et clause RGPD signés</dd></div>
@@ -429,7 +430,7 @@ input::placeholder{color:#7d8698}
       <tbody>
         <tr><th scope="row">Chatbots et agents IA</th><td>Réponses fausses, fuites, injections, actions non autorisées</td><td>Prompts et garde-fous durcis, escalade humaine</td></tr>
         <tr><th scope="row">RAG</th><td>Droits d'accès, réponses hors documents, données personnelles</td><td>Droits par document, filtrage des données personnelles, sources citées</td></tr>
-        <tr><th scope="row">Sur demande</th><td colspan="2">Agents vocaux, serveurs MCP</td></tr>
+        <tr><th scope="row">Sur demande</th><td colspan="2">Agents vocaux, serveurs MCP. <a class="link" href="#rdv" data-need="Demande de devis (sur demande)">Demander un devis</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -449,7 +450,7 @@ input::placeholder{color:#7d8698}
     <h2 id="h-methode">Comment se passe le test</h2>
     <p class="lead">Trois étapes, avec la même personne du début à la fin.</p>
     <ol class="steps">
-      <li><span class="n" aria-hidden="true">1</span><div><h3>Simuler de vrais clients</h3><p>Nous écrivons des centaines de scénarios à partir de vos vrais cas&nbsp;: demandes simples, clients pressés, hors sujet, pièges. Des clients simulés appellent ou écrivent à votre agent sur un accès de test.</p></div></li>
+      <li><span class="n" aria-hidden="true">1</span><div><h3>Simuler de vrais clients</h3><p>Nous écrivons des centaines de scénarios à partir de vos vrais cas&nbsp;: demandes simples, clients pressés, hors sujet, pièges. Des clients simulés écrivent à votre assistant sur un accès de test.</p></div></li>
       <li><span class="n" aria-hidden="true">2</span><div><h3>Noter chaque erreur</h3><p>Chaque réponse fausse, promesse non autorisée, transfert raté ou fuite est classée par gravité, avec la façon de la corriger. Elle devient un test que le suivi relance automatiquement.</p></div></li>
       <li><span class="n" aria-hidden="true">3</span><div><h3>Recevoir le rapport</h3><p>Vous recevez un rapport lisible par la direction et un plan d'action. Les données sont traitées selon l'accord signé avec vous, puis supprimées.</p></div></li>
     </ol>
@@ -499,16 +500,16 @@ input::placeholder{color:#7d8698}
 <section class="sec" id="offres" aria-labelledby="h-offres">
   <div class="wrap">
     <h2 id="h-offres" class="wide">Le test, la correction,<br> puis le suivi</h2>
-    <p class="lead">Le test, à prix fixe, montre où votre agent se trompe. La correction, au forfait, règle les problèmes du rapport. Le suivi relance les tests automatiquement pour que rien ne se dégrade.</p>
+    <p class="lead">Le test, à prix fixe, montre où votre assistant se trompe. La correction, au forfait, règle les problèmes du rapport. Le suivi relance les tests automatiquement pour que rien ne se dégrade.</p>
 
     <div class="track"><h3>Vos assistants IA</h3><p>Chatbot, agent IA ou RAG, construit par vous ou par une agence</p></div>
     <div class="cells">
       <article class="cell offer">
-        <h3>Test de votre agent</h3>
+        <h3>Test de votre assistant</h3>
         <p class="meta">Une à deux semaines, à distance</p>
-        <p class="desc">Nous simulons des centaines de conversations à partir de vos cas pour trouver où votre agent se trompe, invente ou dévoile ce qu'il ne devrait pas.</p>
+        <p class="desc">Nous simulons des centaines de conversations à partir de vos cas pour trouver où votre assistant se trompe, invente ou dévoile ce qu'il ne devrait pas.</p>
         <ul class="inc"><li><strong>Plus de 100 tests</strong> adaptés à votre métier et à vos risques</li><li>Attaques et conversations multi-tours, analyse humaine de chaque échec</li><li>Rapport par gravité, plan d'action priorisé, restitution en visio</li><li>Chatbots, agents IA et RAG&nbsp;: <a class="link" href="#perimetre">voir le tableau</a></li></ul>
-        <div class="price"><p class="big">5&nbsp;900&nbsp;€&nbsp;<small>HT par chatbot</small></p></div>
+        <div class="price"><p class="big">5&nbsp;900&nbsp;€&nbsp;<small>HT par assistant (chatbot, agent IA ou RAG)</small></p></div>
         <div class="pbox"><strong>Offre de lancement — Programme pilote (2 places restantes)</strong><p>-50&nbsp;% sur le test complet (2&nbsp;950&nbsp;€ HT au lieu de 5&nbsp;900&nbsp;€ HT) pour les deux premières entreprises ou agences, en échange d'une étude de cas anonymisée.</p><a class="link" href="#rdv" data-need="Programme pilote">Candidater au programme pilote</a></div>
       </article>
       <article class="cell offer">
@@ -519,15 +520,15 @@ input::placeholder{color:#7d8698}
         <div class="price"><p class="big">Sur devis</p><p class="under">Établi après le test, corrections listées</p></div>
       </article>
       <article class="cell offer">
-        <h3>Suivi de votre agent</h3>
+        <h3>Suivi de votre assistant</h3>
         <p class="meta">Tests en continu, rapport chaque mois</p>
-        <p class="desc">Votre agent reste fiable après chaque mise à jour, sans que vous ayez à y penser.</p>
+        <p class="desc">Votre assistant reste fiable après chaque mise à jour, sans que vous ayez à y penser.</p>
         <ul class="inc"><li>Surveillance continue à chaque évolution de l'agent ou du modèle</li><li>Banc de tests enrichi au fil des nouvelles attaques</li><li>Alerte en cas de régression, rapport mensuel</li></ul>
         <div class="price"><p class="big">Dès 2&nbsp;000&nbsp;€&nbsp;<small>HT par mois</small></p><p class="under">Contrat annuel, après la correction</p></div>
       </article>
     </div>
     <div class="pack">
-      <div><div><h4>Pack complet, recommandé</h4><p>Test, correction et 12&nbsp;mois de suivi à un prix unique, plus avantageux que les trois étapes séparées. Vous pouvez aussi commencer par le test seul.</p></div><div class="pp"><p class="big">Sur devis</p><p class="was">Selon la taille de votre agent</p></div></div>
+      <div><div><h4>Pack complet, recommandé</h4><p>Test, correction et 12&nbsp;mois de suivi à un prix unique, plus avantageux que les trois étapes séparées. Vous pouvez aussi commencer par le test seul.</p></div><div class="pp"><p class="big">Sur devis</p><p class="was">Selon la taille de votre assistant</p></div></div>
       <div id="agences"><div><h4>Autres options, sur devis</h4><p>Offre agences&nbsp;: trois tests à tarif réduit pour les agents que vous livrez à vos clients. Réduction de votre facture IA&nbsp;: rémunérée sur les économies mesurées. Parlez-en pendant l'appel.</p></div></div>
     </div>
 
@@ -559,16 +560,17 @@ input::placeholder{color:#7d8698}
     <div>
       <h2 id="h-q">Questions fréquentes</h2>
       <p class="lead">Une autre question&nbsp;? Posez-la pendant l'appel.</p>
+      <p class="more"><a class="btn solid" href="#rdv">Réserver un appel de 30&nbsp;min</a></p>
     </div>
     <ul>
-      <li><details><summary>Comment testez-vous un agent vocal ou un chatbot&nbsp;?<i aria-hidden="true"></i></summary><p>Nous préparons des scénarios à partir de vos cas&nbsp;: une liste de demandes fréquentes, ou des conversations passées anonymisées. Des clients simulés appellent ou écrivent ensuite à votre agent sur un accès de test, et chaque conversation est enregistrée puis notée. Nous ne contactons jamais vos vrais clients.</p></details></li>
+      <li><details><summary>Comment testez-vous un chatbot, un agent IA ou un RAG&nbsp;?<i aria-hidden="true"></i></summary><p>Nous préparons des scénarios à partir de vos cas&nbsp;: une liste de demandes fréquentes, ou des conversations passées anonymisées. Des clients simulés écrivent ensuite à votre assistant sur un accès de test, et chaque conversation est enregistrée puis notée. Nous ne contactons jamais vos vrais clients.</p></details></li>
       <li><details><summary>Vous êtes une agence qui construit des agents&nbsp;?<i aria-hidden="true"></i></summary><p>Nous pouvons tester les agents que vous livrez à vos clients, avant la mise en ligne ou après une mise à jour. Vous gardez la relation avec votre client et recevez un rapport que vous pouvez lui montrer. Pour commencer, l'offre agences regroupe trois tests à tarif réduit, sur devis.</p></details></li>
       <li><details><summary>Est-ce conforme au RGPD&nbsp;?<i aria-hidden="true"></i></summary><p>Rien ne commence sans votre accord écrit&nbsp;: un accord de sous-traitance (article 28 du RGPD) et un accord de confidentialité sont signés avant tout accès. Les conversations sont anonymisées avant analyse, traitées selon l'accord signé avec vous, jamais utilisées pour entraîner un modèle, puis supprimées en fin de mission avec confirmation écrite.</p></details></li>
-      <li><details><summary>À quoi aurez-vous accès&nbsp;?<i aria-hidden="true"></i></summary><p>À ce que vous choisissez de nous ouvrir&nbsp;: un numéro ou un accès de test à votre agent, et une liste de demandes réelles. Nous n'avons pas besoin d'accéder à vos serveurs.</p></details></li>
+      <li><details><summary>À quoi aurez-vous accès&nbsp;?<i aria-hidden="true"></i></summary><p>À ce que vous choisissez de nous ouvrir&nbsp;: un numéro ou un accès de test à votre assistant, et une liste de demandes réelles. Nous n'avons pas besoin d'accéder à vos serveurs.</p></details></li>
       <li><details><summary>Combien de temps cela prend-il&nbsp;?<i aria-hidden="true"></i></summary><p>Une à deux semaines pour le test, à distance. Votre équipe y consacre quelques heures&nbsp;: le lancement, la préparation des accès et la restitution. Après le premier appel, vous recevez une note de cadrage et un devis écrits sous 48&nbsp;h.</p></details></li>
       <li><details><summary>Et si le test trouve beaucoup de problèmes&nbsp;?<i aria-hidden="true"></i></summary><p>Le rapport et le plan d'action vous appartiennent&nbsp;: votre équipe ou votre agence peut corriger seule. Si vous préférez, nous faisons la correction au forfait, la liste des corrections est fixée dans le devis et le résultat est mesuré sur les mêmes tests, avant et après. Nous ne promettons pas zéro erreur&nbsp;: nous nous engageons sur un objectif mesuré.</p></details></li>
-      <li><details><summary>Que contient un pack complet&nbsp;?<i aria-hidden="true"></i></summary><p>Les trois étapes à un prix unique&nbsp;: le test, la correction et 12&nbsp;mois de suivi. Le prix est établi sur devis, selon la taille de votre agent et le nombre de conversations à tester. Vous pouvez toujours commencer par le test seul et décider ensuite.</p></details></li>
-      <li><details><summary>Qu'est-ce que le pré-diagnostic gratuit&nbsp;?<i aria-hidden="true"></i></summary><p>Quelques questions sur votre agent&nbsp;: ce qu'il fait, à qui il parle, ce qu'il peut promettre. Nous vous renvoyons par écrit les premiers risques à vérifier. C'est gratuit et sans engagement, et cela vous aide à savoir si un test est utile.</p></details></li>
+      <li><details><summary>Que contient un pack complet&nbsp;?<i aria-hidden="true"></i></summary><p>Les trois étapes à un prix unique&nbsp;: le test, la correction et 12&nbsp;mois de suivi. Le prix est établi sur devis, selon la taille de votre assistant et le nombre de conversations à tester. Vous pouvez toujours commencer par le test seul et décider ensuite.</p></details></li>
+      <li><details><summary>Qu'est-ce que le pré-diagnostic gratuit&nbsp;?<i aria-hidden="true"></i></summary><p>Quelques questions sur votre assistant&nbsp;: ce qu'il fait, à qui il parle, ce qu'il peut promettre. Nous vous renvoyons par écrit les premiers risques à vérifier. C'est gratuit et sans engagement, et cela vous aide à savoir si un test est utile.</p></details></li>
           </ul>
   </div>
 </section>
@@ -578,15 +580,15 @@ input::placeholder{color:#7d8698}
   <section class="wrap endwrap" id="rdv" aria-labelledby="h-rdv">
     <div class="end-panel">
       <div>
-        <h2 id="h-rdv">Parlons de votre agent IA en 30&nbsp;minutes</h2>
+        <h2 id="h-rdv">Parlons de votre assistant IA en 30&nbsp;minutes</h2>
         <p class="lead">Appel gratuit en visio, sans engagement. Note de cadrage et devis écrits sous 48&nbsp;h.</p>
-        <p class="prediag" id="prediag"><strong>Pré-diagnostic gratuit&nbsp;:</strong> répondez à quelques questions sur votre agent. Nous vous renvoyons par écrit les premiers risques à vérifier, sans engagement.</p>
+        <p class="prediag" id="prediag"><strong>Pré-diagnostic gratuit&nbsp;:</strong> répondez à quelques questions sur votre assistant. Nous vous renvoyons par écrit les premiers risques à vérifier, sans engagement.</p>
         <p class="pilot"><strong>Programme pilote&nbsp;:</strong> -50&nbsp;% sur le test complet (2&nbsp;950&nbsp;€ HT) pour les deux premières entreprises ou agences, en échange d'une étude de cas anonymisée. <a class="link" href="#rdv" data-need="Programme pilote">Candidater</a></p>
       </div>
       <form id="f" novalidate>
         <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
         <label for="need">Votre demande</label>
-        <select id="need" name="need"><option>Appel de 30 minutes</option><option>Pré-diagnostic gratuit</option><option>Programme pilote</option></select>
+        <select id="need" name="need"><option>Appel de 30 minutes</option><option>Pré-diagnostic gratuit</option><option>Programme pilote</option><option>Demande de devis (sur demande)</option></select>
         <label for="mail">E-mail professionnel</label>
         <div class="row">
           <input id="mail" name="mail" type="email" autocomplete="email" placeholder="vous@entreprise.fr" aria-describedby="err">
