@@ -70,6 +70,7 @@ img{display:block;max-width:100%;height:auto}
 .btn.solid:hover{background:#1f3d73;border-color:#1f3d73}
 .link{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;transition:text-decoration-thickness .15s,text-decoration-color .15s}
 .link:hover{text-decoration-thickness:2px}
+.link{position:relative}.link::after{content:"";position:absolute;inset:-13px -4px}
 
 /* menu */
 .top{position:sticky;top:0;z-index:20;background:var(--band);border-bottom:1px solid transparent;transition:border-color .2s,background-color .2s}
