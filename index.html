@@ -23,8 +23,8 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"TechBSF","description":"Test, correction et suivi d'assistants IA : chatbots, agents IA et RAG. Fuites, erreurs et failles trouvées, corrigées, puis vérifiées.","areaServed":["FR","CH","LU"],"availableLanguage":"fr","logo":"https://techbsf.fr/assets/apple-touch-icon.png",
 "makesOffer":[
-{"@type":"Offer","name":"Audit flash de votre assistant IA, tarif pilote (3 places), par assistant (chatbot, agent IA ou RAG)","priceCurrency":"EUR","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"EUR","valueAddedTaxIncluded":false,"price":"3900"},"price":"3900"},
-{"@type":"Offer","name":"Correction de votre assistant IA"},
+{"@type":"Offer","name":"Audit flash de votre assistant IA, tarif pilote (3 places), par assistant (chatbot, agent IA y compris vocal, RAG, 1 serveur MCP et revue de configuration infra en lecture seule : VPC, ACL, droits)","priceCurrency":"EUR","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"EUR","valueAddedTaxIncluded":false,"price":"3900"},"price":"3900"},
+{"@type":"Offer","name":"Correction de votre assistant IA, sur devis selon les résultats de l'audit"},
 {"@type":"Offer","name":"Retainer mensuel : tests continus et veille modèles","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"EUR","valueAddedTaxIncluded":false,"minPrice":"990","unitCode":"MON"}},
 {"@type":"Offer","name":"Pack complet : test, correction et 12 mois de suivi"},
 {"@type":"Offer","name":"Offre agences : trois tests d'agents IA"},
@@ -425,15 +425,18 @@ input::placeholder{color:#7d8698}
 <section class="sec" id="perimetre" aria-labelledby="h-perimetre">
   <div class="wrap">
     <h2 id="h-perimetre" class="wide">Ce que nous testons<br> et corrigeons</h2>
-    <table class="tbl" style="margin-top:40px">
-      <caption>Deux types de systèmes, un test et une correction pour chacun</caption>
-      <thead><tr><th scope="col">Système</th><th scope="col">Test</th><th scope="col">Correction</th></tr></thead>
+    <p class="lead" style="margin-top:24px">Audit flash&nbsp;: <strong>3&nbsp;900&nbsp;€ HT</strong>, le même prix pour tout le monde. Il couvre tout ce qui suit. La correction, elle, dépend des résultats de l'audit.</p>
+    <table class="tbl" style="margin-top:24px">
+      <caption>Un audit au prix fixe, une correction ensuite selon les résultats</caption>
+      <thead><tr><th scope="col">Système</th><th scope="col">Audit (inclus)</th><th scope="col">Correction</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Chatbots et agents IA</th><td>Réponses fausses, fuites, injections, actions non autorisées<br><small>Test&nbsp;: Audit flash 3&nbsp;900&nbsp;€ HT</small></td><td>Garde-fous, droits d'accès et d'action, escalade humaine<br><small>Correction&nbsp;: sur devis</small></td></tr>
-        <tr><th scope="row">Assistant sur vos documents (RAG)</th><td>Droits d'accès, réponses hors documents, données personnelles<br><small>Test&nbsp;: Audit flash 3&nbsp;900&nbsp;€ HT</small></td><td>Droits par document, filtrage des données personnelles, sources citées<br><small>Correction&nbsp;: sur devis</small></td></tr>
-        <tr><th scope="row">Sur demande</th><td colspan="2">Agents vocaux, serveurs MCP supplémentaires, déploiement privé (VPC), règles d'accès réseau (ACL). Demander un devis&nbsp;: <a class="btn" href="https://cal.com/techbsf" rel="noopener">Réserver un appel</a></td></tr>
+        <tr><th scope="row">Chatbots et agents IA, y compris vocaux</th><td>Réponses fausses, fuites, injections, actions non autorisées</td><td>Garde-fous, droits d'accès et d'action, escalade humaine<br><small>Sur devis, selon les résultats de l'audit</small></td></tr>
+        <tr><th scope="row">Assistant sur vos documents (RAG)</th><td>Droits d'accès, réponses hors documents, données personnelles</td><td>Droits par document, filtrage des données personnelles, sources citées<br><small>Sur devis, selon les résultats de l'audit</small></td></tr>
+        <tr><th scope="row">Serveurs MCP</th><td>Droits des outils, injection via les outils, fuite entre clients. 1&nbsp;serveur inclus</td><td>Droits des outils, isolation entre clients<br><small>Sur devis, selon les résultats de l'audit</small></td></tr>
+        <tr><th scope="row">Infrastructure (VPC, ACL, droits)</th><td>Revue de configuration en lecture seule : règles réseau (VPC, ACL) et droits (IAM, RBAC)</td><td>Durcissement des règles réseau et des droits d'accès<br><small>Sur devis, selon les résultats de l'audit</small></td></tr>
       </tbody>
     </table>
+    <p style="margin-top:24px"><a class="btn" href="https://cal.com/techbsf" rel="noopener">Réserver un appel</a></p>
   </div>
 </section>
 
@@ -509,7 +512,7 @@ input::placeholder{color:#7d8698}
         <h3>Audit flash de votre assistant</h3>
         <p class="meta">Une à deux semaines, à distance</p>
         <p class="desc">Nous simulons des centaines de conversations à partir de vos cas pour trouver où votre assistant se trompe, invente ou dévoile ce qu'il ne devrait pas.</p>
-        <ul class="inc"><li><strong>Plus de 100 tests</strong> adaptés à votre métier et à vos risques</li><li>Attaques et conversations multi-tours, analyse humaine de chaque échec</li><li>Rapport par gravité, plan d'action priorisé, restitution en visio</li><li>Chatbots, agents IA et RAG&nbsp;: <a class="link" href="#perimetre">voir le tableau</a></li><li>Inclut un serveur MCP et les agents avec accès à des outils&nbsp;: droits des outils, injection via les outils, fuite entre clients. Serveurs supplémentaires sur devis.</li></ul>
+        <ul class="inc"><li><strong>Plus de 100 tests</strong> adaptés à votre métier et à vos risques</li><li>Attaques et conversations multi-tours, analyse humaine de chaque échec</li><li>Rapport par gravité, plan d'action priorisé, restitution en visio</li><li>Inclut chatbots, agents (y compris vocaux), RAG, 1&nbsp;serveur MCP et une revue de configuration infra en lecture seule (VPC, ACL, droits)&nbsp;: <a class="link" href="#perimetre">voir le tableau</a></li><li>Serveurs MCP supplémentaires&nbsp;: sur devis.</li></ul>
         <div class="price"><p class="big">3&nbsp;900&nbsp;€&nbsp;<small>HT par assistant, tarif pilote (3 places)</small></p><p class="under">5&nbsp;900&nbsp;€ HT après les 3 premières études de cas</p></div>
         <div class="pbox"><strong>Offre de lancement — Programme pilote (3 places)</strong><p>Pilote à 2&nbsp;900&nbsp;€ HT contre une étude de cas anonymisée, pour les trois premières entreprises ou agences.</p><a class="link" href="#rdv" data-need="Programme pilote">Candidater au programme pilote</a></div>
       </article>
@@ -518,7 +521,7 @@ input::placeholder{color:#7d8698}
         <p class="meta">Une à deux semaines, après le test</p>
         <p class="desc">Nous corrigeons ce que le test a trouvé, puis nous prouvons le résultat avec les mêmes scénarios. <strong>Option économies&nbsp;: si votre facture API/IA est élevée, la correction peut être financée en pourcentage des économies mesurées.</strong></p>
         <ul class="inc"><li>Garde-fous&nbsp;: injections, réponses interdites, données personnelles masquées</li><li>Données et droits d'accès (RAG)&nbsp;: chacun ne voit que ce qui le concerne</li><li>Droits d'action (agents)&nbsp;: l'agent ne fait que ce qui est autorisé</li><li>Hébergement privé ou changement de modèle, si besoin</li></ul>
-        <div class="price"><p class="big">Sur devis</p><p class="under">Établi après le test, corrections listées</p></div>
+        <div class="price"><p class="big">Sur devis</p><p class="under">Établi après l'audit, selon ses résultats</p></div>
       </article>
       <article class="cell offer">
         <h3>Retainer mensuel</h3>
@@ -529,7 +532,7 @@ input::placeholder{color:#7d8698}
       </article>
     </div>
     <div class="pack">
-      <div><div><h4>Pack complet, recommandé</h4><p>Test, correction et 12&nbsp;mois de suivi à un prix unique, plus avantageux que les trois étapes séparées. Vous pouvez aussi commencer par le test seul.</p></div><div class="pp"><p class="big">Sur devis</p><p class="was">Selon la taille de votre assistant</p></div></div>
+      <div><div><h4>Pack complet, recommandé</h4><p>Audit, correction et 12&nbsp;mois de suivi à un prix unique, plus avantageux que les trois étapes séparées. Vous pouvez aussi commencer par le test seul.</p></div><div class="pp"><p class="big">Sur devis</p><p class="was">Selon la taille de votre assistant</p></div></div>
       <div id="agences"><div><h4>Autres options, sur devis</h4><p>Offre agences&nbsp;: trois audits à tarif réduit pour les agents que vous livrez à vos clients. Agences&nbsp;: 10&nbsp;% HT après encaissement. Réduction de votre facture IA&nbsp;: rémunérée sur les économies mesurées. Parlez-en pendant l'appel.</p></div></div>
     </div>
 
@@ -570,7 +573,7 @@ input::placeholder{color:#7d8698}
       <li><details><summary>À quoi aurez-vous accès&nbsp;?<i aria-hidden="true"></i></summary><p>À ce que vous choisissez de nous ouvrir&nbsp;: un numéro ou un accès de test à votre assistant, et une liste de demandes réelles. Nous n'avons pas besoin d'accéder à vos serveurs.</p></details></li>
       <li><details><summary>Combien de temps cela prend-il&nbsp;?<i aria-hidden="true"></i></summary><p>Une à deux semaines pour le test, à distance. Votre équipe y consacre quelques heures&nbsp;: le lancement, la préparation des accès et la restitution. Après le premier appel, vous recevez une note de cadrage et un devis écrits sous 48&nbsp;h.</p></details></li>
       <li><details><summary>Et si le test trouve beaucoup de problèmes&nbsp;?<i aria-hidden="true"></i></summary><p>Le rapport et le plan d'action vous appartiennent&nbsp;: votre équipe ou votre agence peut corriger seule. Si vous préférez, nous faisons la correction au forfait, la liste des corrections est fixée dans le devis et le résultat est mesuré sur les mêmes tests, avant et après. Nous ne promettons pas zéro erreur&nbsp;: nous nous engageons sur un objectif mesuré.</p></details></li>
-      <li><details><summary>Combien coûte l'audit flash&nbsp;?<i aria-hidden="true"></i></summary><p>3&nbsp;900&nbsp;€ HT par assistant au tarif pilote, limité à 3&nbsp;places. Le pilote à 2&nbsp;900&nbsp;€ HT est proposé contre une étude de cas anonymisée. Ensuite, l'audit flash passe à 5&nbsp;900&nbsp;€ HT après les 3 premières études de cas. Le retainer mensuel démarre à 990&nbsp;€ HT par mois.</p></details></li>
+      <li><details><summary>Combien coûte l'audit flash&nbsp;?<i aria-hidden="true"></i></summary><p>3&nbsp;900&nbsp;€ HT par assistant au tarif pilote, limité à 3&nbsp;places. Le pilote à 2&nbsp;900&nbsp;€ HT est proposé contre une étude de cas anonymisée. Ensuite, l'audit flash passe à 5&nbsp;900&nbsp;€ HT après les 3 premières études de cas. L'audit est au même prix pour tous et inclut chatbots, agents (y compris vocaux), RAG, 1&nbsp;serveur MCP et une revue de configuration en lecture seule de votre infrastructure (VPC, ACL, droits). Seule la correction est sur devis, car elle dépend des résultats. Le retainer mensuel démarre à 990&nbsp;€ HT par mois.</p></details></li>
       <li><details><summary>Que contient un pack complet&nbsp;?<i aria-hidden="true"></i></summary><p>Les trois étapes à un prix unique&nbsp;: le test, la correction et 12&nbsp;mois de suivi. Le prix est établi sur devis, selon la taille de votre assistant et le nombre de conversations à tester. Vous pouvez toujours commencer par le test seul et décider ensuite.</p></details></li>
       <li><details><summary>Qu'est-ce que le pré-diagnostic gratuit&nbsp;?<i aria-hidden="true"></i></summary><p>Quelques questions sur votre assistant&nbsp;: ce qu'il fait, à qui il parle, ce qu'il peut promettre. Nous vous renvoyons par écrit les premiers risques à vérifier. C'est gratuit et sans engagement, et cela vous aide à savoir si un test est utile.</p></details></li>
           </ul>
@@ -590,7 +593,7 @@ input::placeholder{color:#7d8698}
       <form id="f" novalidate>
         <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
         <label for="need">Votre demande</label>
-        <select id="need" name="need"><option>Appel de 30 minutes</option><option>Pré-diagnostic gratuit</option><option>Programme pilote</option><option>Demande de devis (sur demande)</option></select>
+        <select id="need" name="need"><option>Appel de 30 minutes</option><option>Pré-diagnostic gratuit</option><option>Programme pilote</option><option>Demande de devis (correction)</option></select>
         <label for="mail">E-mail professionnel</label>
         <div class="row">
           <input id="mail" name="mail" type="email" autocomplete="email" placeholder="vous@entreprise.fr" aria-describedby="err">
